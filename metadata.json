@@ -1,0 +1,5 @@
+{
+  "name": "KFC Clone - Conversion Optimized",
+  "description": "A high-converting fast food ordering website with mobile-first design, clear CTAs, and strong visual appeal.",
+  "requestFramePermissions": ["geolocation"]
+}
